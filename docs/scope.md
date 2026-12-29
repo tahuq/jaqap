@@ -1,8 +1,9 @@
 # tedit
 
-Small Python command for header diff across email addresses and headers, written so the output can be committed and diffed. This is part of the Dovrenhake project.
+Small Python command for header diff across email addresses and headers, written so the output can be committed and diffed.
 
 tedit - header diff for email addresses and headers, in Python
+
 
 ## Documentation
 
