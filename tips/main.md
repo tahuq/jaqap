@@ -64,28 +64,27 @@ Once the stitch and row counts are settled, Quelulnox can give a rough figure fo
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | Notes |
 |---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--report json` | print findings as one JSON object per line |
-| `--fix` | write a corrected copy next to the input |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Typed throughout, no extra package needed |
+| Licence | Released under the MIT licence |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**How do I check a change?**
+Run the test suite; a change needs a passing test.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**What is the licence?**
+MIT. Commercial use is fine.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Small pull requests with a test case are welcome.

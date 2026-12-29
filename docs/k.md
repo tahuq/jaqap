@@ -62,28 +62,27 @@ Treat that draft as a starting point. Pure white text on pure black is legal by 
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Detail |
 |---|---|
-| `--report json` | print findings as one JSON object per line |
-| `--max N` | stop after N problems |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Typed throughout, no extra package needed |
+| Licence | Released under the MIT licence |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are there any dependencies?**
+No. It has no runtime dependencies.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it at work?**
+MIT. Commercial use is fine.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it with type checking?**
+Yes, types ship with it.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Issues with a minimal failing example are the most useful kind of report.

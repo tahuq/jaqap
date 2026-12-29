@@ -80,26 +80,27 @@ MIT
 - [Releases](https://github.com/tahuq/jaqap/releases)
 - [Wiki](https://github.com/tahuq/jaqap/wiki)
 
-## Options
+## Requirements
 
-| Flag | What it does |
+| Item | Notes |
 |---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--report json` | print findings as one JSON object per line |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | Only the standard library |
+| Types | Typed throughout, no extra package needed |
+| Licence | Released under the MIT licence |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How do I check a change?**
+Add a test for the case you care about and run the suite.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Are there any dependencies?**
+No, installing it adds only this package.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Please include the exact input that misbehaves.

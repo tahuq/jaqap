@@ -79,28 +79,27 @@ ISC. Use it in closed or open projects as you like.
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | What to expect |
 |---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-| `--report json` | print findings as one JSON object per line |
-| `--max N` | stop after N problems |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Type definitions ship with the package |
+| Licence | MIT |
+| Tests | Run them before sending a change |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**What is the licence?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Does it pull in other packages?**
+No. It has no runtime dependencies.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Issues with a minimal failing example are the most useful kind of report.

@@ -67,28 +67,27 @@ A yearly reset is optional, and the previous order can be archived under the sea
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | What to expect |
 |---|---|
-| `--fix` | write a corrected copy next to the input |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Type definitions ship with the package |
+| Licence | MIT, see the LICENSE file |
+| Tests | Run them before sending a change |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are there any dependencies?**
+No. It has no runtime dependencies.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Issues with a minimal failing example are the most useful kind of report.

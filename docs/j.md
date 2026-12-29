@@ -63,27 +63,26 @@ Early figures from Pleskeisdu are rough, and each refill date comes with an earl
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Detail |
 |---|---|
-| `--fix` | write a corrected copy next to the input |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--stdin` | read from standard input instead of a file |
-| `--max N` | stop after N problems |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | No runtime packages |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT, see the LICENSE file |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Are types included?**
+Yes, types ship with it.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**How do I check a change?**
+Add a test for the case you care about and run the suite.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Can I use it at work?**
+MIT. Commercial use is fine.
 
 ## Contributing
 

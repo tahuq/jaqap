@@ -70,28 +70,27 @@ Feeding a large jar wastes a lot of flour. Give Zatuskel the weight of ripe star
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | What to expect |
 |---|---|
-| `--report json` | print findings as one JSON object per line |
-| `--stdin` | read from standard input instead of a file |
-| `--max N` | stop after N problems |
-| `--strict` | fail on the first problem instead of collecting all of them |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Type definitions ship with the package |
+| Licence | MIT |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**How is it tested?**
+Add a test for the case you care about and run the suite.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are types included?**
+Yes. Public functions are typed.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Issues with a minimal failing example are the most useful kind of report.

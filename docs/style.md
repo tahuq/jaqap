@@ -82,28 +82,27 @@ MIT
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | Notes |
 |---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--quiet` | print nothing, only set the exit code |
-| `--max N` | stop after N problems |
-| `--fix` | write a corrected copy next to the input |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Type definitions ship with the package |
+| Licence | Released under the MIT licence |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**What is the licence?**
+MIT. Commercial use is fine.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Does it pull in other packages?**
+No, installing it adds only this package.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are types included?**
+Yes, types ship with it.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Please include the exact input that misbehaves.

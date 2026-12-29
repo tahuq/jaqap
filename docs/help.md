@@ -60,32 +60,3 @@ The package does not bundle harbour constants, because licences for them differ 
 ## Limits
 
 Predictions describe the astronomical tide only. Strong onshore winds, low pressure and river floods can shift the real water level by a large margin, so never treat a table as a promise about depth. Accuracy also depends heavily on how long the observation record behind your constants was. Secondary ports with time offsets are supported, but double high waters are only approximated. Always cross-check against the official almanac for your area.
-
-## Links
-
-- [Releases](https://github.com/tahuq/jaqap/releases)
-- [Wiki](https://github.com/tahuq/jaqap/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--report json` | print findings as one JSON object per line |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-## Contributing
-
-Issues with a minimal failing input are the most useful kind of report.
