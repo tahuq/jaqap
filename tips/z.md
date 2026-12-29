@@ -61,32 +61,3 @@ Every block has a table of passing and failing inputs in the test folder. Run th
 ## Versions
 
 Releases follow semantic versioning. Adding a new block is a minor release; changing the wording of an error is not breaking, but changing its path format is, and waits for the next major version.
-
-## Links
-
-- [Releases](https://github.com/tahuq/jaqap/releases)
-- [Wiki](https://github.com/tahuq/jaqap/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-
-## FAQ
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-## Contributing
-
-Issues with a minimal failing input are the most useful kind of report.

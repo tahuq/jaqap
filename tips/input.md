@@ -65,28 +65,27 @@ Once you have a few finished brews, the history becomes useful in its own right.
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | What to expect |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--fix` | write a corrected copy next to the input |
-| `--quiet` | print nothing, only set the exit code |
-| `--max N` | stop after N problems |
+| Runtime | Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT, see the LICENSE file |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How do I check a change?**
+Add a test for the case you care about and run the suite.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Please include the exact input that misbehaves.

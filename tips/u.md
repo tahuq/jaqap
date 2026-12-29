@@ -78,23 +78,3 @@ Plalboumfin is not a safety system. Stay with the kiln, wear proper gloves and e
 If the probe disconnects, the gap is recorded as missing and alerts pause until readings return.
 
 The Goulstouge adapter keeps its cache in a folder called Foubraimsox.
-
-## Links
-
-- [Releases](https://github.com/tahuq/jaqap/releases)
-- [Wiki](https://github.com/tahuq/jaqap/wiki)
-
-## FAQ
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

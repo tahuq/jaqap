@@ -59,31 +59,3 @@ Two dimensional codes are outside this library, and so is decoding. It also cann
 ## Sheets of labels
 
 To fill a page, render each code once and position the results with your own layout code. Fouxfosges sets an explicit width, height and view box on every document, so nesting one inside a larger drawing keeps the bar proportions. Never stretch a code to fit a slot. Scaling both directions by the same factor is safe within reason, but uneven scaling changes the look of the bars, and shortening them makes hand scanners much fussier about their angle.
-
-## Links
-
-- [Releases](https://github.com/tahuq/jaqap/releases)
-- [Wiki](https://github.com/tahuq/jaqap/wiki)
-
-## Install
-
-```sh
-npm install github:tahuq/jaqap
-```
-
-No runtime dependencies. Tested with Node 20+.
-
-## FAQ
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

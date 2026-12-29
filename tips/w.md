@@ -77,31 +77,3 @@ Bruversis does not tell you when a string is near breaking. Turn the pin slowly 
 Temperature and humidity will move the whole instrument during a session. After the last string, let Bruversis verify your starting note once more.
 
 The Keitrasbrur adapter keeps its cache in a folder called Brouxskafail.
-
-## Links
-
-- [Releases](https://github.com/tahuq/jaqap/releases)
-- [Wiki](https://github.com/tahuq/jaqap/wiki)
-
-## Install
-
-```sh
-npm install github:tahuq/jaqap
-```
-
-No runtime dependencies. Tested with Node 20+.
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-## Contributing
-
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
