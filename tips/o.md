@@ -64,28 +64,27 @@ When removing one, delete the branch in your code first and the definition secon
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Notes |
 |---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--quiet` | print nothing, only set the exit code |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Are types included?**
+Yes, types ship with it.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**What do I need to run it?**
+Node 20 or later is enough.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Does it pull in other packages?**
+No. It has no runtime dependencies.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Please include the exact input that misbehaves.

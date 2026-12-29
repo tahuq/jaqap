@@ -64,28 +64,27 @@ Once two seasons are recorded, `log.compare(2025, 2026, { month: 3 })` puts the 
 npm install github:tahuq/jaqap
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | Notes |
 |---|---|
-| `--max N` | stop after N problems |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
-| `--strict` | fail on the first problem instead of collecting all of them |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | None at runtime |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**What is the licence?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Does it pull in other packages?**
+No, installing it adds only this package.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Issues with a minimal failing example are the most useful kind of report.

@@ -61,32 +61,3 @@ Every block has a table of passing and failing inputs in the test folder. Run th
 ## Versions
 
 Releases follow semantic versioning. Adding a new block is a minor release; changing the wording of an error is not breaking, but changing its path format is, and waits for the next major version.
-
-## Links
-
-- [Releases](https://github.com/tahuq/jaqap/releases)
-- [Wiki](https://github.com/tahuq/jaqap/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--fix` | write a corrected copy next to the input |
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-## Contributing
-
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.

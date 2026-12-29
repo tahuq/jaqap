@@ -57,32 +57,3 @@ The test folder holds about 2,000 addresses from public bug reports of other val
 ## Versions
 
 Releases follow semantic versioning. An address that was accepted will stay accepted within a major version, even if a later reading of the standard says otherwise.
-
-## Links
-
-- [Releases](https://github.com/tahuq/jaqap/releases)
-- [Wiki](https://github.com/tahuq/jaqap/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-
-## FAQ
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-## Contributing
-
-Issues with a minimal failing input are the most useful kind of report.
